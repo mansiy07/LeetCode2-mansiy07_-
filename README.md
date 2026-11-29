@@ -324,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1791-find-center-of-star-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2076-process-restricted-friend-requests) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -352,4 +353,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
