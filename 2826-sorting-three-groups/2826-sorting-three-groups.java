@@ -1,6 +1,6 @@
 class Solution{
     public int minimumOperations(List<Integer> nums){
-        int[] dp=new int[4];
+        int dp[]=new int[4];
         for(int num:nums){
             int a=dp[1],b=dp[2],c=dp[3];
             dp[1]=a+(num==1?0:1);
