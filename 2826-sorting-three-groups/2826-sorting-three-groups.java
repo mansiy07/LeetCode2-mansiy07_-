@@ -1,4 +1,3 @@
-
 class Solution{
     public int minimumOperations(List<Integer> nums){
         int[] dp=new int[4];
