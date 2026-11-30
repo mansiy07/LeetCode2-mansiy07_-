@@ -10,7 +10,7 @@ class Solution {
         }
         boolean vis[]=new boolean[n];
         Queue<Integer> q=new LinkedList<>();
-        q.offer(source);
+        q.add(source);
         vis[source]=true;
         while(!q.isEmpty()){
             int node=q.poll();
@@ -18,7 +18,7 @@ class Solution {
             for(int next:adj.get(node)){
                 if(!vis[next]){
                     vis[next]=true;
-                    q.offer(next);
+                    q.add(next);
                 }
             }
         }
