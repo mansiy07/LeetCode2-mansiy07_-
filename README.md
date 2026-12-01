@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0650-2-keys-keyboard) |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3360-stone-removal-game](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3360-stone-removal-game) |
@@ -236,12 +237,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2826-sorting-three-groups](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2826-sorting-three-groups) |
 | [3934-smallest-unique-subarray](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3934-smallest-unique-subarray) |
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Algorithm X
 |  |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Range Minimum/Maximum Query
 |  |
@@ -381,4 +385,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
