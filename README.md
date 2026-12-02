@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0643-maximum-average-subarray-i) |
+| [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0813-largest-sum-of-averages](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0813-largest-sum-of-averages) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
 | [3033-modify-the-matrix](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3033-modify-the-matrix) |
 ## Complete Knapsack
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1971-find-if-path-exists-in-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -377,12 +380,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2076-process-restricted-friend-requests) |
 ## Quickselect
