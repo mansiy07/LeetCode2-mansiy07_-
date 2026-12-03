@@ -1,7 +1,7 @@
 class Solution{
     public int minPathSum(int[][] grid){
         int m=grid.length,n=grid[0].length;
-        int[][] dp=new int[m][n];
+        int dp[][]=new int[m][n];
         for(int[] row:dp) Arrays.fill(row,-1);
         return solve(m-1,n-1,grid,dp);
     }
