@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0239-sliding-window-maximum) |
 | [0303-range-sum-query-immutable](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
 | [3033-modify-the-matrix](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3033-modify-the-matrix) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0733-flood-fill) |
@@ -399,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1202-smallest-string-with-swaps) |
