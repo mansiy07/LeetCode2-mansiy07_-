@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0474-ones-and-zeroes) |
 | [0647-palindromic-substrings](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0647-palindromic-substrings) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
+| [1143-longest-common-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1202-smallest-string-with-swaps) |
 | [1436-destination-city](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1436-destination-city) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0813-largest-sum-of-averages](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0813-largest-sum-of-averages) |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
+| [1143-longest-common-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1143-longest-common-subsequence) |
 | [1220-count-vowels-permutation](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1220-count-vowels-permutation) |
 | [1388-pizza-with-3n-slices](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1388-pizza-with-3n-slices) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -422,4 +424,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
