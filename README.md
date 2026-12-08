@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0027-remove-element) |
 | [0051-n-queens](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0051-n-queens) |
 | [0064-minimum-path-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0064-minimum-path-sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0344-reverse-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0345-reverse-vowels-of-a-string) |
