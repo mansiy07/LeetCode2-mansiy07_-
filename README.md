@@ -458,4 +458,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1143-longest-common-subsequence) |
+## Database
+|  |
+| ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
