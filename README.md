@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0342-power-of-four) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
 | [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -480,4 +482,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
