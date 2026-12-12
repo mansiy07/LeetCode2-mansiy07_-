@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0650-2-keys-keyboard](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0650-2-keys-keyboard) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0746-min-cost-climbing-stairs) |
+| [0788-rotated-digits](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0788-rotated-digits) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0813-largest-sum-of-averages](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0813-largest-sum-of-averages) |
 | [0877-stone-game](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0877-stone-game) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0650-2-keys-keyboard) |
+| [0788-rotated-digits](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
