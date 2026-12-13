@@ -43,7 +43,6 @@ class Solution {
                 }
             }
         }
-
         int ansLCS=dp[0][0];
         return n+m-2*ansLCS;
     }
