@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0076-minimum-window-substring) |
 | [0344-reverse-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0392-is-subsequence) |
 | [0474-ones-and-zeroes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0474-ones-and-zeroes) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0239-sliding-window-maximum) |
+| [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Sliding Window
 |  |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0076-minimum-window-substring) |
+| [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0560-subarray-sum-equals-k) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1122-relative-sort-array) |
 ## Quicksort
