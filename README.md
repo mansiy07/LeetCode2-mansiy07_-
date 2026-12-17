@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0518-coin-change-ii) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0643-maximum-average-subarray-i) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0392-is-subsequence) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0647-palindromic-substrings](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0905-sort-array-by-parity) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0076-minimum-window-substring) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0560-subarray-sum-equals-k) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
 | [0997-find-the-town-judge](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0997-find-the-town-judge) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
 | [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -352,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
 | [0368-largest-divisible-subset](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0368-largest-divisible-subset) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
 | [0905-sort-array-by-parity](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
