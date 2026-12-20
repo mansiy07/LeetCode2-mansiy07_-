@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0233-number-of-digit-one) |
 | [0322-coin-change](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0357-count-numbers-with-unique-digits](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0357-count-numbers-with-unique-digits) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0233-number-of-digit-one) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0357-count-numbers-with-unique-digits) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0233-number-of-digit-one) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0509-fibonacci-number) |
