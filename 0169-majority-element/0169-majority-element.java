@@ -1,15 +1,15 @@
 class Solution {
-    public static int fxn(int nums[],int i,int candidate,int count){
-        if(i==nums.length) return candidate;
+    public static int fxn(int nums[],int i,int majorEle,int count){
+        if(i==nums.length) return majorEle;
         if(count==0){
-            candidate=nums[i];
+            majorEle=nums[i];
             count=1;
-        }else if(nums[i]==candidate){
+        }else if(nums[i]==majorEle){
             count++;
         }else{
             count--;
         }
-        return fxn(nums,i+1,candidate,count);
+        return fxn(nums,i+1,majorEle,count);
     }
     public int majorityElement(int[] nums) {
         return fxn(nums,0,0,0);
