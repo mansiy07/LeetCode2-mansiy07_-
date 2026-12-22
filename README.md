@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0239-sliding-window-maximum) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0076-minimum-window-substring) |
+| [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -360,11 +362,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
 | [0368-largest-divisible-subset](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0368-largest-divisible-subset) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
@@ -393,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1122-relative-sort-array) |
@@ -575,4 +580,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
