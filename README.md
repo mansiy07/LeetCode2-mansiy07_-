@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0518-coin-change-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0560-subarray-sum-equals-k) |
+| [0594-longest-harmonious-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0643-maximum-average-subarray-i) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0695-max-area-of-island) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0239-sliding-window-maximum) |
+| [0594-longest-harmonious-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0643-maximum-average-subarray-i) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3364-minimum-positive-sum-subarray) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0560-subarray-sum-equals-k) |
+| [0594-longest-harmonious-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0594-longest-harmonious-subsequence) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
 | [0997-find-the-town-judge](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0997-find-the-town-judge) |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
@@ -373,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0368-largest-divisible-subset) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0594-longest-harmonious-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0594-longest-harmonious-subsequence) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
 | [0905-sort-array-by-parity](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
@@ -399,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
+| [0594-longest-harmonious-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0594-longest-harmonious-subsequence) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1122-relative-sort-array) |
 ## Quicksort
