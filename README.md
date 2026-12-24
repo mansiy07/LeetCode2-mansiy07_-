@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0027-remove-element) |
 | [0051-n-queens](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0064-minimum-path-sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0064-minimum-path-sum) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
 | [1388-pizza-with-3n-slices](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1388-pizza-with-3n-slices) |
