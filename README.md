@@ -546,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0596-classes-with-at-least-5-students) |
 | [0619-biggest-single-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0619-biggest-single-number) |
 | [1084-sales-analysis-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1084-sales-analysis-iii) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1327-list-the-products-ordered-in-a-period) |
 ## Binary Indexed Tree
 |  |
 | ------- |
