@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0647-palindromic-substrings) |
 | [0791-custom-sort-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0791-custom-sort-string) |
 | [1143-longest-common-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1143-longest-common-subsequence) |
+| [1189-maximum-number-of-balloons](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1202-smallest-string-with-swaps) |
 | [1436-destination-city](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1436-destination-city) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0997-find-the-town-judge) |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
 | [1122-relative-sort-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1122-relative-sort-array) |
+| [1189-maximum-number-of-balloons](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1357-apply-discount-every-n-orders) |
 | [1436-destination-city](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1436-destination-city) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0594-longest-harmonious-subsequence) |
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1122-relative-sort-array) |
+| [1189-maximum-number-of-balloons](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1189-maximum-number-of-balloons) |
 ## Quicksort
 |  |
 | ------- |
