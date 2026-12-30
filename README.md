@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1436-destination-city) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2826-sorting-three-groups](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2826-sorting-three-groups) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1202-smallest-string-with-swaps) |
 | [1436-destination-city](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1436-destination-city) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2315-count-asterisks](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2315-count-asterisks) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1357-apply-discount-every-n-orders) |
 | [1436-destination-city](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1436-destination-city) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/3483-unique-3-digit-even-numbers) |
@@ -423,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1122-relative-sort-array) |
 | [1189-maximum-number-of-balloons](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1189-maximum-number-of-balloons) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quicksort
 |  |
 | ------- |
