@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0200-number-of-islands](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0268-missing-number) |
 | [0303-range-sum-query-immutable](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0233-number-of-digit-one) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0357-count-numbers-with-unique-digits) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1027-longest-arithmetic-subsequence](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1027-longest-arithmetic-subsequence) |
 | [1201-ugly-number-iii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/1201-ugly-number-iii) |
@@ -376,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -391,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0324-wiggle-sort-ii) |
 | [0368-largest-divisible-subset](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0368-largest-divisible-subset) |
 | [0389-find-the-difference](https://github.com/mansiy07/LeetCode2-mansiy07_-/tree/master/0389-find-the-difference) |
